@@ -1,0 +1,17 @@
+{
+  "titulo": "Espiral da maré baixa",
+  "forma": "espiral",
+  "raio_m": 18,
+  "voltas": 4,
+  "material": "pedra da praia",
+  "espacamento_m": 0.45,
+  "local": "faixa de areia firme, fora da restinga",
+  "permissoes": {
+    "autorizacao_local": true,
+    "material_do_local": true,
+    "fora_de_area_sensivel": true,
+    "devolucao_prevista": true,
+    "sem_pisotear": true,
+    "registro_sem_perturbacao": false
+  }
+}
